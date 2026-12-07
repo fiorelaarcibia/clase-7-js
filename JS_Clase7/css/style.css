@@ -1,0 +1,44 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef2f7;
+    margin: 20px;
+}
+
+header {
+    background-color: #1d4ed8;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.panel {
+    background-color: white;
+    padding: 15px;
+    margin-top: 15px;
+    border: 1px solid #cbd5e1;
+}
+
+input {
+    padding: 6px;
+    margin: 5px 10px 10px 0;
+}
+
+button {
+    background-color: #1d4ed8;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+#mensaje {
+    color: #1d4ed8;
+    font-weight: bold;
+}
+
+.tarjeta {
+    background-color: #f8fafc;
+    border: 1px solid #1d4ed8;
+    padding: 10px;
+    margin-top: 10px;
+}
